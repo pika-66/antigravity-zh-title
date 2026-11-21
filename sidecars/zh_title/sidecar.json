@@ -1,0 +1,18 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "会话标题默认中文",
+  "description": "Automatically translates English Antigravity conversation titles into Simplified Chinese.",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "会话标题默认中文",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "中文标题"
+      }
+    ]
+  }
+}

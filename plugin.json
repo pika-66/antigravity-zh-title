@@ -1,0 +1,9 @@
+{
+  "name": "agy-zh-title",
+  "displayName": "会话标题默认中文",
+  "version": "1.0.0",
+  "description": "自动将反重力生成的英文会话标题翻译为自然简洁的中文，保留技术专有名词，支持侧栏开关与一键恢复原英文标题。",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/pika-66/antigravity-zh-title",
+  "repository": "https://github.com/pika-66/antigravity-zh-title"
+}
